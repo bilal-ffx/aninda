@@ -1,0 +1,14 @@
+name: Derle
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  derle:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          swiftc -O -swift-version 5 -target "$(uname -m)-apple-macos12.0" \
+            -framework AppKit -framework Quartz -framework Carbon -framework CoreServices \
+            -framework NetFS -framework UniformTypeIdentifiers \
+            Sources/*.swift -o Aninda

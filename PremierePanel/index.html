@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Anında Relink</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="bolt">⚡</span> Anında Relink <span id="hostLbl" class="host"></span></div>
+    <div id="conn" class="conn"><span class="dot"></span><span id="connText">…</span></div>
+  </header>
+
+  <div class="actions">
+    <button id="scanBtn" class="primary"></button>
+    <button id="relinkBtn" disabled></button>
+  </div>
+
+  <div id="summary" class="summary"></div>
+
+  <nav id="tabs" class="tabs">
+    <button data-f="all" class="on"></button>
+    <button data-f="found"></button>
+    <button data-f="multiple"></button>
+    <button data-f="offline"></button>
+    <button data-f="missing"></button>
+    <button data-f="done"></button>
+  </nav>
+
+  <div id="list" class="list"></div>
+
+  <footer>
+    <div class="opts">
+      <label><input type="checkbox" id="rescanAfter" checked> <span id="rescanLbl"></span></label>
+      <label><input type="checkbox" id="otherExt"> <span id="otherExtLbl"></span></label>
+    </div>
+    <span id="foot"></span>
+  </footer>
+
+  <script src="js/localdb.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

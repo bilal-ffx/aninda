@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>Anında</string>
+    <key>CFBundleDisplayName</key><string>Anında</string>
+    <key>CFBundleIdentifier</key><string>com.xbearmedia.aninda</string>
+    <key>CFBundleExecutable</key><string>Aninda</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSMinimumSystemVersion</key><string>12.0</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+    <key>NSDesktopFolderUsageDescription</key><string>Anında, Masaüstündeki dosyaları aranabilir yapmak için dizinler.</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>Anında, Belgeler klasöründeki dosyaları aranabilir yapmak için dizinler.</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>Anında, İndirilenler klasöründeki dosyaları aranabilir yapmak için dizinler.</string>
+    <key>NSRemovableVolumesUsageDescription</key><string>Anında, harici diskleri aranabilir yapmak için dizinler.</string>
+    <key>NSNetworkVolumesUsageDescription</key><string>Anında, ağ disklerini (NAS) aranabilir yapmak için dizinler.</string>
+</dict>
+</plist>

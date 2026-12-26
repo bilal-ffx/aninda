@@ -74,6 +74,10 @@ Dizin bilgisayarında, `~/Library/Application Support/Aninda` klasöründe tutul
 
 Windows'taki [Everything](https://www.voidtools.com) uygulamasından esinlenildi. voidtools veya Adobe ile bir bağlantısı yoktur.
 
+## Lisans
+
+[MIT](LICENSE)
+
 ---
 
 Bilal Garanlı · [bilalgaranli.com](https://bilalgaranli.com)
